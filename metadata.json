@@ -1,0 +1,8 @@
+{
+  "name": "AI Task & Time Prioritizer",
+  "description": "An intelligent AI time management and task prioritization assistant featuring automated matrix categorization, optimal schedule planning, deep work focus timers, and smart task breakdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
